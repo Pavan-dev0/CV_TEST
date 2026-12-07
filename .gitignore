@@ -1,8 +1,13 @@
 __pycache__/
 *.py[cod]
 .venv/
+.venv312/
 venv/
 .env
 .DS_Store
 .streamlit/
 *.zip
+validation_results.csv
+model_cache/
+.model_cache/
+hf_cache/
